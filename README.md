@@ -45,9 +45,9 @@ The Weather Dashboard window will open. Please enter the latitude and longitude 
 
 ## 5. Project Files
 
-- `main.py` – Main Application.
-- `requirements.txt` – Lists the external Python libraries which are required.
-- `favourites.json` – Created automatically when favourite locations are saved.
+- main.py – Main Application.
+- requirements.txt – Lists the external Python libraries which are required.
+- favourites.json – Created automatically when favourite locations are saved.
 
 ## 6. API 
 
