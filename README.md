@@ -14,21 +14,16 @@ Download or clone this repository to your computer.
 
 Open the project folder in VS Code and run:
 
-```bash
 python -m venv .venv
-```
 
 **Step 3: Install the required libraries**
 
-```bash
 pip install -r requirements.txt
-```
 
 **Step 4: Run the application**
 
-```bash
 python main.py
-```
+
 The Weather Dashboard window will open. Please enter the latitude and longitude to get weather information.
 
 ## 3. Features
