@@ -1,4 +1,4 @@
-# Emilyn's Weather Dashboard
+# Weather Dashboard
 
 ## 1. Project Description
 
